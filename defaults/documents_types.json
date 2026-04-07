@@ -1,0 +1,3490 @@
+[
+  {
+    "id": "28c9e025-53ad-4ffc-b7a9-fc76adec637e",
+    "name": "Акт о нарушении трудовой дисциплины",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c7511f91-f1d0-4d92-99ae-6fac84804a2e",
+    "name": "Акт о появлении работника на работе в состоянии опьянения",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "30e2f211-8cf4-47fd-b221-0a876cd24b84",
+    "name": "Акт о списании объекта основных средств",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "0b1c0f98-9d94-4616-80b8-c508c15255b7",
+    "name": "Акт об аннулировании",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "dbb683a7-548f-4fe6-b7b6-79173dbc8abc",
+    "name": "Акт об отказе давать письменные объяснения",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e1c8e70c-f1c2-43f3-83ed-3dba8bc65ed8",
+    "name": "Акт об отказе от ознакомления под роспись с приказом о применении дисциплинарного взыскания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "58ec167f-bf4e-4120-9070-6ac5e8c37ed9",
+    "name": "Акт об отказе работника от ознакомления с актом",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f51c6a2e-d69d-4106-867a-3b14596817c0",
+    "name": "Акт об отказе работника от ознакомления с приказом",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "634cd18b-7259-4f60-b458-efe13d2532fa",
+    "name": "Акт об отказе работника от ознакомления с приказом об отстранении от работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "08df9656-b971-4e65-8c01-8b5e106b4ca5",
+    "name": "Акт об отказе работника от подписания уведомления об изменении условий трудового договора",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "ea7cc31f-872a-4fb6-a4af-c63e51a2e340",
+    "name": "Акт об отказе работника от получения под роспись уведомления о предстоящем увольнении",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cb131827-d25f-40ae-bfc3-f3e2ef7b6179",
+    "name": "Акт об уклонении работника от прохождения инструктажа по охране труда и технике безопасности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fef31fb1-fff7-43de-ac90-35b6ec579822",
+    "name": "Акт об уклонении работника от прохождения обязательного медицинского осмотра",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7cc0dc4f-ea23-4b36-8bdb-b7eee1355735",
+    "name": "Акт передачи оборудования сотруднику",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c395b2f3-7f6d-4883-9f1f-34dd83c551bb",
+    "name": "Акт приёма-передачи служебных произведений",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "d42823ef-8cf0-4dc9-8554-c8f19c3bf4d8",
+    "name": "Анкета кандидата",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "04d5e1c1-dac3-4b20-b6dd-6758e413f93b",
+    "name": "График отпусков",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7e919079-e9b8-4cf3-977c-6463ca9d0a68",
+    "name": "График сменности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fe3ff228-6a91-4665-8b6b-89df8fdf31cc",
+    "name": "Договор дарения",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4e9f2f51-88ea-41d9-8cc2-cfb512ad59bb",
+    "name": "Договор о полной индивидуальной материальной ответственности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "686522be-6002-4b33-92de-2d6c7a15cb2d",
+      "name": "Договор о полной индивидуальной материальной ответственности",
+      "code": "03.003",
+      "signingByEmployeeSesEnabled": false,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "940b1c11-f154-4cbf-8fd2-561044873e73",
+    "name": "Договор о полной коллективной (бригадной) материальной ответственности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "483debdc-d69e-4a74-b708-57d4ffab5bce",
+      "name": "Договор о коллективной (бригадной) материальной ответственности",
+      "code": "03.004",
+      "signingByEmployeeSesEnabled": false,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4a6a1570-abbd-43bb-9f50-9042ef23a8d0",
+    "name": "Документ",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "11a308ec-8299-4680-81af-c25e25b35776",
+    "name": "Должностные инструкции",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2269e299-73e6-40fe-b4cd-9733e653b917",
+    "name": "Дополнительное соглашение к трудовому договору",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "3a1170fe-bb89-4db5-9e3e-0dcab8fecd7f",
+      "name": "Приложение к трудовому договору либо отдельное соглашение к нему о недостающих условиях трудового договора",
+      "code": "01.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "8e30103b-9404-4c2a-9e7e-6b24eaacfc1a",
+    "name": "Заявление",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fb4a18ea-8e75-4b34-880a-02d4cc85884a",
+    "name": "Заявление на страхование ДМС",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cc43a1da-8c3b-43cd-9de4-cf424cf46f62",
+    "name": "Заявление о выборе выплаты заработной платы (банк)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fcc1d798-87d6-4223-9fe6-79a5b2dc821b",
+    "name": "Заявление о выдаче вкладыша в трудовую книжку",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+      "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+      "code": "12.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f975922a-2d9a-4497-8c17-6a13f110e94f",
+    "name": "Заявление о выдаче дубликата трудовой книжки",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+      "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+      "code": "12.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3b9a312b-91ab-4633-9801-5dd8cc4c5a7a",
+    "name": "Заявление о выдаче справки с места работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+      "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+      "code": "12.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "71f663cc-0169-43e0-b6e7-b4268560178c",
+    "name": "Заявление о выдаче трудовой книжки",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cdefc9cc-37c3-4950-8b03-4773e636a111",
+    "name": "Заявление о выплате пособия по беременности и родам",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f46c2cbf-ad35-43de-a6db-4440e9d68ebe",
+    "name": "Заявление о выплате пособия по уходу за ребенком до достижения им возраста полутора лет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6b07400b-2c7d-4de5-a0af-f63639baedb6",
+    "name": "Заявление о выходе на неполный рабочий день или о работе на дому во время отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "586b9b5d-97cc-4521-a6f3-0e8663849074",
+    "name": "Заявление о госслужбе",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "629da12f-ef18-4845-83ad-0ceefc7e7cc6",
+    "name": "Заявление о досрочном выходе на работу из отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a8bf7b18-48d6-4e2f-9547-aabb57639f81",
+    "name": "Заявление о кадровом перемещении",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "79944678-7b98-4672-8aa3-d0f7b5d10608",
+    "name": "Заявление о налоговых вычетах",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f0075c35-d9f1-4e9c-ae75-5c6231603405",
+    "name": "Заявление о переводе женщины, имеющей ребенка в возрасте до полутора лет, на другую работу в случае невозможности выполнения прежней работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c72b2d19-ddba-411b-ae34-b54aba605815",
+    "name": "Заявление о переносе отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a594b011-ad1d-49ba-a567-0e3bde80416e",
+      "name": "Заявление работника о переносе ежегодного оплачиваемого отпуска на другой срок",
+      "code": "02.013",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "05d15089-e051-483a-a548-dae2e9f54fa7",
+    "name": "Заявление о перечислении зарплаты",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "807578d6-ec0d-41db-ae0c-4da6f0fbf919",
+    "name": "Заявление о предоставлении дополнительного выходного дня без сохранения заработной платы одному из родителей (опекуну, попечителю, приемному родителю), работающему в районах Крайнего Севера и приравненных к ним местностях, имеющему ребенка в возрасте до шестнадцати лет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "ea4d2daa-0e1f-4020-b385-664c4fdfd8fa",
+    "name": "Заявление о предоставлении дополнительного дня отдыха (отгула) в связи со сдачей крови",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "773405fa-33e9-4068-9d18-76e5a124a8e7",
+    "name": "Заявление о предоставлении ежегодного оплачиваемого отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e5a09531-ccaa-4614-a998-29130b40c82c",
+    "name": "Заявление о предоставлении копий документов, связанных с работой",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+      "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+      "code": "12.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f246f83d-716a-470b-977d-4b10c90a11a6",
+    "name": "Заявление о предоставлении отпуска по беременности и родам",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "9029a977-6b26-49b1-9b3c-040863c185aa",
+    "name": "Заявление о предоставлении отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "39770847-d9df-4c01-b75b-e15f09d61678",
+    "name": "Заявление о предоставлении отпуска по уходу за ребенком при усыновлении",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2acb0408-b8b9-414d-93aa-5bc218d3d87b",
+    "name": "Заявление о предоставлении работнику, совмещающему работу с получением образования, дополнительного (учебного) отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7f98868a-7eed-4837-8143-b81cf0bdb8da",
+    "name": "Заявление о приеме на работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "ca8c1b7b-96f2-4610-bb9f-6357061189b1",
+    "name": "Заявление о расторжении трудового договора по соглашению сторон",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6cea6abb-6a7a-410f-b393-1e9a5f07dc75",
+    "name": "Заявление о снижении нормы выработки (норм обслуживания) или о переводе на другую работу в связи с беременностью (легкий труд)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "12d0ff3e-ca30-4b61-8bc8-86dda49d6203",
+    "name": "Заявление об освобождении от работы в связи со сдачей крови и связанным с этим медицинским обследованием",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2eeb4a5a-db23-46f8-8092-e1dc92d9b023",
+    "name": "Заявление об освобождении от работы для прохождения диспансеризации",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "1b46c390-6642-4e2f-9205-aaa87bdd1a84",
+    "name": "Заявление об отзыве заявления на увольнение",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "44b42ef4-adb2-4719-9134-1b4cfc3d588c",
+    "name": "Заявление об увольнении",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "deae7438-7e2b-4819-a320-4332442c49c7",
+    "name": "Заявление об удержании из заработной платы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "afc4ecb2-bb8d-432f-a1f1-7b045806d6ff",
+    "name": "Заявление об установлении неполного рабочего дня (неполной рабочей недели)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "47f91972-8eb3-4ac6-91a5-a9eb6bc756e3",
+    "name": "Заявление работника о возмещении заработка, не полученного в связи с незаконным лишением возможности трудиться",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "439c357c-85dc-404e-8a78-23e42ec69ace",
+    "name": "Заявление работника о выборе оплаты за привлечение к работе в выходной день",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f3194b82-51d9-4e39-a0a0-f53d041d8a16",
+    "name": "Заявление работника о выборе формы ведения ТК",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "61dbbfab-8e8d-4778-a527-3712d86e35bc",
+    "name": "Заявление работника о назначении единовременного пособия при рождении ребенка",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "80a268a4-6ac2-41b7-bf87-c1d841fd8dc9",
+    "name": "Заявление работника о назначении ежемесячной компенсационной выплаты на период отпуска по уходу за ребенком в возрасте до трех лет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e0a1b369-bb5b-4996-935c-da3a4006c713",
+    "name": "Заявление работника о предоставлении дополнительного времени отдыха за сверхурочную работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "dba5469a-a38c-4dbb-9f68-283048f8c457",
+    "name": "Заявление работника о предоставлении дополнительных оплачиваемых выходных дней для ухода за ребенком-инвалидом",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "8dea64bb-be63-4c31-abfb-572e94da9dee",
+    "name": "Заявление работника о предоставлении отпуска без сохранения заработной платы (за свой счет)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "bd9df29c-2e29-4286-9a87-f8aa53052d81",
+    "name": "Заявление работника о предоставлении перерывов для кормления ребенка в возрасте до полутора лет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "0ef39e55-6d81-4918-bf64-6a6d11ff78be",
+    "name": "Заявление работника о приостановлении работы в связи с задержкой выплаты заработной платы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cee516d1-aaa7-41b2-8d65-2c0c8684aee7",
+    "name": "Заявление работника об оказании материальной помощи",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7eb1bf66-7a64-4785-b8e8-70968e6c9173",
+    "name": "Заявление работника об отмене дополнительной работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3be7f9cc-cedb-499b-8498-10c5af0bc814",
+    "name": "Изменение графика работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5d18f3ff-ffae-46cf-a045-1aed5b70b156",
+    "name": "Изменение к трудовому договору",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "960743fd-a3e0-4a95-9f89-17c238ed23f3",
+      "name": "Соглашение об изменении определенных сторонами условий трудового договора",
+      "code": "10.001",
+      "signingByEmployeeSesEnabled": false,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "df7a98c4-dec0-4f8e-8262-76c5c89186e6",
+    "name": "Инструктаж",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "612013ea-b61a-421b-9d3c-8392b96886b1",
+    "name": "Инструкция по работе с интернет заказами в аптеке",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "0471b5e1-77ee-453e-93cc-0398ddef14a2",
+    "name": "Информирование об условиях обработки персональных данных работников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3dd43830-79f8-48a4-8bc7-cb559fcf5a8a",
+    "name": "Корпоративные стандарты внешнего вида сотрудников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "ccfff6f6-df17-4f3d-ab2b-3e6f02de1c68",
+    "name": "Листы ознакомления с локально-нормативными актами, приказами, распоряжениями Генерального директора Общества",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "266ca8f0-cb6c-403f-bfb4-ea995be80936",
+      "name": "Ознакомление с локальным нормативным актом, непосредственно связанным с трудовой деятельностью",
+      "code": "01.010",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "510b6f84-832a-40b1-8276-4304cfb1217f",
+    "name": "Личная карточка",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6b976435-72e4-4760-878b-f23f6d88c336",
+    "name": "Локальный нормативный акт",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "95750834-7749-49b3-8484-8e9a85309e6a",
+    "name": "Обязанности граждан по воинскому учету",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2620a969-5e10-45fd-a24e-dfcf7e0fde7f",
+    "name": "Обязательство о неразглашении персональных данных",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e0a7ca56-7436-45ab-8105-8dc4d9d9e085",
+    "name": "Оплата дней ухода за детьми-инвалидами",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "549cf603-4d24-4499-a616-37feeba36a1c",
+    "name": "Отзыв работником согласия на обработку персональных данных",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f8b5ebcf-19e8-407a-95e5-f0ac7320cb16",
+    "name": "Отпуск без сохранения оплаты",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7255831c-900e-42d8-a723-d4d6fefabb4c",
+    "name": "Письменное согласие работника на возложение исполнения дополнительных обязанностей",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a2ed6b29-4bec-4c98-952e-0f9be0678225",
+    "name": "Письменное согласие работника на поручение ему дополнительной работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "86b1b7d3-7f9f-4180-a169-f475611a63f1",
+    "name": "Письменное согласие работника на привлечение к работе в выходной день",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "1c70b1b9-52ef-4513-86bd-36878a14d77d",
+      "name": "Согласие работника на привлечение его к работе в выходные и нерабочие праздничные дни",
+      "code": "02.010",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "089c1cd0-72da-449d-ad63-8128c057205d",
+    "name": "Письменное согласие работника на привлечение к сверхурочной работе",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "be48b42d-3228-4f5f-b6ea-01270f88c1ad",
+      "name": "Согласие работника на привлечение его к сверхурочной работе, незапрещенной ему по состоянию здоровья в соответствии с медицинским заключением",
+      "code": "02.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "29cf7763-0e69-4c94-b73c-25ae08316722",
+    "name": "План работы на время прохождения ИС",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e0b67457-d477-4d96-b4f7-c684566ae43c",
+    "name": "Положение о безопасности объектов",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4d01204e-0c2f-473e-822b-67274c0347a2",
+    "name": "Положение о защите персональных данных",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "e31ad5b2-a941-47b8-9a21-7bb74355898d",
+      "name": "Документы работодателя, устанавливающие порядок обработки персональных данных работников, а также об их правах и обязанностях в этой области",
+      "code": "09.005",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c549846f-e6e7-4a06-9acf-d9ac6e4ed5d4",
+    "name": "Положение о командировках",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "33fddd0e-9b44-4bd6-983a-08735bf11060",
+    "name": "Положение о премировании работников аптечных организаций",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f6ba6a05-9698-45c0-a240-00de66c11314",
+    "name": "Положение о премировании работников офиса",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "8fdfc6af-241e-4d2d-a01a-08787b4c66de",
+    "name": "Положение о служебных произведениях",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fdef055b-0090-493f-9211-845e2615868d",
+    "name": "Положение о сохранении служебной и коммерческой тайны",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a56c8887-5984-41e6-89a7-191e9cbc51dc",
+    "name": "Положение о социальных выплатах работникам",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "57584a39-523a-45bc-88d9-63b72c5acaf4",
+    "name": "Положение об информационной безопасности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5629c9cd-4429-4910-89cf-b9d32e230e62",
+    "name": "Положение об исследовании стандартов качества обслуживания аптечных организаций методом «Таинственный покупатель»",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2e6241c9-d92b-4a0d-ab29-4acedfa9d314",
+    "name": "Положение об оплате труда работников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c2fabbae-6825-424e-a564-d5b80b32fc5a",
+    "name": "Положение об участии в эксперименте",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "030585f3-2bc0-4534-9812-147835edbd93",
+    "name": "Правила внутреннего трудового распорядка",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "fe46bb25-369a-4288-a4ad-1735f074745c",
+      "name": "Правила внутреннего трудового распорядка",
+      "code": "02.025",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "9ae79ab6-0518-4960-8110-75d1e34d50f8",
+    "name": "Правила использования ресурсов сети интернет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+      "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+      "code": "01.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "1367851b-f701-4515-bb0e-42aa7654975e",
+    "name": "Предложение другой работы при приостановлении специального права",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "bc328461-ddaa-409c-bd1e-9fc24bd17018",
+    "name": "Предложение о переводе на работу в другую местность вместе с работодателем",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "808e5967-7291-4ae0-8514-fe2555cb2c7b",
+    "name": "Предложение работнику другой работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "ff3b3783-f7d8-4cf3-8cf6-c13f81e30533",
+      "name": "Предложение работнику о другой имеющейся у работодателя работы",
+      "code": "10.010",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2bddd639-010e-4472-8828-bb43974a2791",
+    "name": "Предложение работнику о переводе на вакантные должности в связи с отказом от продолжения работы в новых условиях",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b178b2a9-6d10-4719-b640-a6d02c3f16e7",
+    "name": "Предложение работнику о переводе на другую работу по медицинским показаниям",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "998f2ad6-6439-4198-a2da-ec3dabf5a806",
+      "name": "Согласие работника на перевод на другую имеющуюся у работодателя работу, не противопоказанную работнику по состоянию здоровья",
+      "code": "10.007",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3f6f34c0-3389-41f6-828a-05abef17dfcf",
+    "name": "Предложение руководителю о временном переводе на другую работу по медицинским показаниям",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "998f2ad6-6439-4198-a2da-ec3dabf5a806",
+      "name": "Согласие работника на перевод на другую имеющуюся у работодателя работу, не противопоказанную работнику по состоянию здоровья",
+      "code": "10.007",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6669d6b9-f75f-48ad-a571-8711242fc6a8",
+    "name": "Приказ на материальную помощь",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2f337735-86fc-4407-bbfb-e884ea1d3938",
+    "name": "Приказ о возложении обязанностей по охране труда",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7d769971-1e44-4707-aa09-ebb203d211b9",
+    "name": "Приказ о возмещении расходов при переезде на работу в другую местность",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "64069179-1d52-4741-880b-f007cb259964",
+    "name": "Приказ о возмещении расходов, связанных с использованием личного имущества",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "d4cbfe26-829c-4718-b013-be346ea8541e",
+    "name": "Приказ о выплатах за наставничество",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "85fbbb46-59bc-4909-8667-b344d360d4cf",
+    "name": "Приказ о выплате работнику денежной компенсации за задержку заработной платы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b4016fb7-39dd-4c07-88ff-91093d8ee132",
+    "name": "Приказ о выполнении работы на дому в период отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5dcc5c68-e2f4-4c8a-83a4-40f8948b5a60",
+    "name": "Приказ о допуске работника к работе после отстранения",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "409cac49-8473-465d-8b61-f7816fd45a65",
+    "name": "Приказ о досрочной отмене неполного рабочего времени",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b5ac91a5-975a-462d-9408-8c66fb26326d",
+    "name": "Приказ о досрочном выходе на работу из отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b72943bf-58f3-4b34-8af7-fcee714e76b5",
+    "name": "Приказ о направлении работника в командировку",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "57421f28-1f9b-426e-8722-b8e02eefaf4e",
+      "name": "Согласие работника на направление его в служебную командировку",
+      "code": "02.018",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "41b3d92d-7f20-4256-b8c1-bd8c731f2161",
+    "name": "Приказ о переводе работника на другую работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "df155b15-7c13-4c95-a767-09602d9a4986",
+      "name": "Согласие на перевод на другую работу",
+      "code": "10.002",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e9fd132b-356b-469e-b3fc-b24718509b06",
+    "name": "Приказ о перемещении работника",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5df32cb0-0279-40b1-98ee-cf7250ad38e4",
+    "name": "Приказ о переносе отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b0da6345-cbe6-43e6-8e47-65f9ab2f4d55",
+    "name": "Приказ о поощрении сотрудников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4542605a-e8bd-49b9-8922-871f846a7b27",
+    "name": "Приказ о поручении дополнительной работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "d183e032-f09a-4fb3-bda1-92abe8b413b5",
+    "name": "Приказ о предоставлении дополнительного времени отдыха за переработку в предпраздничный день",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "33962800-519d-4cbb-a4a9-29845ea534da",
+    "name": "Приказ о предоставлении дополнительного времени отдыха за сверхурочную работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "48cb17ab-83f1-4d67-84d8-dd7a834636e6",
+    "name": "Приказ о предоставлении дополнительного дня отдыха донору",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "76c55a7c-5052-4113-b9e7-970fb08960e4",
+    "name": "Приказ о предоставлении дополнительного дня отдыха за работу в выходные или нерабочие праздничные дни",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "99996e98-8e98-4ae7-bf35-cb0a548fda5c",
+    "name": "Приказ о предоставлении дополнительных перерывов в связи с кормлением ребенка до достижением им возраста полутора лет",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "745bcb84-adbf-4ba5-9961-f486ab0097a0",
+    "name": "Приказ о предоставлении отпуска по беременности и родам",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "95a8b278-14ae-4473-8c3b-5c303183ef0e",
+    "name": "Приказ о предоставлении отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "26a052a1-599c-4759-b7ee-5e5705a18ee1",
+    "name": "Приказ о предоставлении отпуска работнику",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "12811184-5967-4bf2-936f-913e2b1b1992",
+    "name": "Приказ о предоставлении работнику, совмещающему работу с получением образования, дополнительного (учебного) отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "129db70c-0b3e-46a4-a326-cb942b7b3d3b",
+    "name": "Приказ о прекращении трудового договора",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a7d14895-a14b-4852-b38c-5e136d40fd41",
+    "name": "Приказ о привлечении к работе за пределами нормальной продолжительности рабочего времени при работе в режиме ненормированного рабочего дня",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b043edfa-c025-4b16-b1e4-7c7ebf6e337b",
+    "name": "Приказ о привлечении работника к материальной ответственности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "11ed2fb9-27d4-4cf6-844d-b630e452232d",
+    "name": "Приказ о привлечении работника к работе в выходной или нерабочий праздничный день",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "1c70b1b9-52ef-4513-86bd-36878a14d77d",
+      "name": "Согласие работника на привлечение его к работе в выходные и нерабочие праздничные дни",
+      "code": "02.010",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3a081fd0-444f-425c-b64a-67b417cfffb1",
+    "name": "Приказ о привлечении работника к сверхурочной работе",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "f2121a66-b273-4edd-b2d9-8942b8bac59e",
+      "name": "Согласие работника на привлечение его к сверхурочной работе",
+      "code": "02.008",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b1692f52-5ca8-4a57-b4b5-f23493a86c26",
+    "name": "Приказ о приеме на работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2d4ebb01-86d7-4db7-afbd-84c05caa7027",
+    "name": "Приказ о применении дисциплинарного взыскания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "cf7bd4a3-e493-4421-b59a-5328037d59b0",
+      "name": "Приказ (распоряжение) работодателя о применении дисциплинарного взыскания",
+      "code": "12.008",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6247e5a6-479c-45e7-8919-8cf596c0d174",
+    "name": "Приказ о проведении специальной оценки условий труда и формировании комиссии по ее проведению",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7a601410-8dc0-464a-b458-4eaf471caa8a",
+    "name": "Приказ о продлении срока командировки",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": true,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "159be34c-9eb0-448d-9a84-3b09b937e88d",
+    "name": "Приказ о работе на условиях неполного рабочего дня во время отпуска по уходу за ребенком",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "56afd06c-2db8-4416-bcc2-22c238371af8",
+    "name": "Приказ о снятии дисциплинарного взыскания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "d041bb0c-02d9-4b87-a9e7-24243a692ed8",
+    "name": "Приказ о создании комиссии по охране труда и о проведении проверки знаний требований охраны труда работников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "1717ce59-891d-4af4-910e-9bfd756bb466",
+    "name": "Приказ о создании комиссии по расследованию несчастного случая",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "ea1e52a7-563e-4ace-95cf-69fd479704fc",
+    "name": "Приказ о установлении компенсационных выплат",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "86104c00-d7af-4037-8c8f-ff2e93869ee5",
+    "name": "Приказ об изменении персональных данных",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "e31ad5b2-a941-47b8-9a21-7bb74355898d",
+      "name": "Документы работодателя, устанавливающие порядок обработки персональных данных работников, а также об их правах и обязанностях в этой области",
+      "code": "09.005",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "01499ece-d6ed-44c8-a9e0-19140ca09956",
+    "name": "Приказ об исполнении обязанностей",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "c9cb9e1a-8e65-441e-b135-02d61d088ae2",
+    "name": "Приказ об объявлении простоя",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5d8ea6ae-f7f8-486d-b667-a85adc186446",
+    "name": "Приказ об освобождении от работы в связи со сдачей крови и связанным с этим медобследованием",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "99f5d53e-148a-4e0c-b549-e14658731d8c",
+    "name": "Приказ об отзыве работника из командировки",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "96b911f9-14c8-4502-a7de-06b587357b24",
+    "name": "Приказ об отзыве работника из отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "17d624b1-6364-4292-8005-6927b13f39b6",
+    "name": "Приказ об отмене дополнительной работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "bab415b2-e09c-4271-a430-36abc0d6c89d",
+    "name": "Приказ об отмене исполнения дополнительных обязанностей",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cd978933-0492-4b2c-aa13-565871264973",
+    "name": "Приказ об отмене отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "790a4106-b4b1-4877-9caf-a12ccc3b74be",
+    "name": "Приказ об отмене приказа об увольнении при восстановлении работника",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7fa24e3d-d0fd-42d1-87d6-a096944fbb85",
+    "name": "Приказ об отстранении работника от работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3855b03a-4079-4f68-9806-1655f25390dc",
+    "name": "Приказ об удержании из заработной платы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f0dd2645-16d8-4170-b4b2-91881b6f05b1",
+    "name": "Приказ об удержании из заработной платы при увольнении за неотработанные дни отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "32df7cc7-7601-4956-b1c9-92f08e0993f8",
+    "name": "Приказ об установлении неполного рабочего времени",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b6137d14-1e9d-401f-89a4-e4a43af09231",
+    "name": "Приказ об установлении неполного рабочего времени структурным подразделениям",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "9ee218d3-b429-4cad-8913-7301c6a7eda0",
+    "name": "Приказ об утверждении графика проведения специальной оценки условий труда",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "52147ef8-9399-4494-a350-90b17b702086",
+    "name": "Приказ об утверждении изменения штатного расписания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "dff4d409-d5c6-4420-9b39-21321c437dcf",
+    "name": "Приказ об утверждении перечня профессий и должностей работников, освобожденных от прохождения первичного инструктажа на рабочем месте",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "22e0e3c6-9579-4563-abeb-c0604dc47825",
+    "name": "Приказ об утверждении штатного расписания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "8127dc33-a39a-493c-99e0-5065ffec07b7",
+    "name": "Приказ по основной деятельности",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e6c63895-cd9f-49f5-a0a7-10a1deac03d4",
+    "name": "Приказы по утверждении и введение в действие ЛНА, изменений в ЛНА",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f684fe00-d3ec-4ba3-b68f-51f4477b3bd4",
+    "name": "Расписка при увольнении",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "460c236f-6e09-4c0f-8006-f5d317b6a5a1",
+    "name": "Расчетный листок",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "284b9887-0d30-471c-88f5-793b593c8fd2",
+    "name": "Сведения о застрахованном лице",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "254e20ae-c4f7-4e33-b440-ecf2f7394387",
+    "name": "Сведения о трудовой деятельности, предоставляемые работнику работодателем",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "31a76476-5854-4386-8d41-62c130fdcab6",
+    "name": "Сведения о трудовой деятельности, предоставляемые работнику работодателем по форме СТД-Р",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+      "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+      "code": "12.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e3c8180d-7511-4c42-9e32-f50c43264194",
+    "name": "Служебное задание для направления в командировку и отчет о его выполнении. Унифицированная форма N Т-10а",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "0ec4da3b-f1a6-41de-9849-99c35a40b959",
+    "name": "Согласие на обработку персональных данных",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "19a9b93e-a2a9-4f44-b8bd-1e2f4ffc42c6",
+      "name": "Согласие работника на сообщение его персональных данных третьей стороне",
+      "code": "09.002",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4f95c86f-5861-4ede-ab08-ae8393278b63",
+    "name": "Согласие об удержании из заработной платы при увольнении за неотработанные дни отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4fb6ccf6-8fb4-42ad-b611-83948006bb65",
+    "name": "Согласие работника на отзыв из отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "20c90934-6c52-4c94-beff-69199de575f2",
+    "name": "Согласие работника на перевод на другую работу",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "df155b15-7c13-4c95-a767-09602d9a4986",
+      "name": "Согласие на перевод на другую работу",
+      "code": "10.002",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "2d6fc411-543b-42c2-9c1f-fcad7170b5d9",
+    "name": "Согласие работника на увольнение до истечения срока предупреждения об увольнении в связи с сокращением численности или штата или в связи с ликвидацией",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "de20d5fe-c48b-45cf-8555-05a56328a7b5",
+    "name": "Соглашение между участниками электронного взаимодействия",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "04cab11c-8cdc-4b54-b812-46d7e4006410",
+    "name": "Соглашение о возмещении причиненного вреда коллективом (бригадой)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "98b98d46-c425-4de8-ac0d-50d8c0d01d6d",
+    "name": "Соглашение о возмещении ущерба с рассрочкой платежа",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "00d54dcf-4eda-413e-bc9b-ab92746412f3",
+    "name": "Соглашение о конфиденциальности и неразглашении коммерческой тайны",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4ea69d22-3804-4fe5-8636-60a72f733da3",
+    "name": "Соглашение о неразглашении информации, составляющей коммерческую тайну",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "3bf11063-27d9-4bbb-89fd-33a766570605",
+    "name": "Соглашение о расторжении трудового договора",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "e1ea3db6-49e7-4872-8b12-da8c1f0f47c0",
+      "name": "Согласие работника на расторжение с ним трудового договора",
+      "code": "11.008",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "68082b43-0ec6-49d9-ac69-bf2d0b004519",
+    "name": "Соглашение о служебных произведениях",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "d85829d3-df67-43e0-a7f3-51be3fdbe77c",
+    "name": "Соглашение об использовании личного имущества (применительно к статье 188 ТК РФ)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fa2e4e43-2e1f-4ff0-a8ac-4da013ec6960",
+    "name": "Соглашение об использовании ЭЦП",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "eabae502-d390-4edf-b1ff-ed1cdc34a714",
+    "name": "Соглашение сторон",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "900aad84-968c-426c-ac8c-4e7ebe4a9582",
+    "name": "Справка 2-НДФЛ",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b767692f-9f65-4ab3-93ff-378be1d03fdd",
+    "name": "Справка по форме 182н",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a1322dd6-3960-4542-9145-8e0014c4f1af",
+    "name": "Справка с места работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5fd5dc72-efb5-4839-9de6-763344d07945",
+    "name": "Табель учета рабочего времени",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e9db3246-7e76-4f2d-be1b-407e6121d8ef",
+    "name": "Требование о даче письменных объяснений работником",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a5370d78-99a3-49d0-a945-08253d44f96d",
+    "name": "Трудовой договор",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "5dea9e86-fec6-44e4-b303-8d70d09ce3f4",
+      "name": "Трудовой договор",
+      "code": "01.006",
+      "signingByEmployeeSesEnabled": false,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "92abce8f-66f6-4b99-9878-e52d17709b95",
+    "name": "Уведомление иностранного работника об увольнении в соответствии с п. 10 или п. 11 ч. 1 ст. 327.6 ТК РФ",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "f1b711ad-75e3-430a-89ca-e53e86ace9ac",
+    "name": "Уведомление о заключении трудового договора с иностранным гражданином",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b194fbf9-3513-44a7-b2f0-ae4466d954d2",
+    "name": "Уведомление о необходимости дачи письменных объяснений работником",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "26c73ac7-988b-4d4e-97d7-cca30dea0c89",
+    "name": "Уведомление о прекращении трудового договора совместителя в связи с приемом работника, для которого работа будет основной",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "cdc65092-421d-45ec-840a-805f23c856f7",
+    "name": "Уведомление о приеме на работу бывшего госслужащего",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "e792d68b-1d27-45f8-8ff0-48d01d05f8e1",
+    "name": "Уведомление о расторжении трудового договора в связи со сменой собственника",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "6c9f8a6c-7bcb-416d-9c28-5e2e8a4210a5",
+    "name": "Уведомление об увольнении в связи с неудовлетворительным результатом испытания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "6578f457-ff08-4184-8df6-5d3f10c2ec59",
+      "name": "Предупреждение о расторжении трудового договора в связи с неудовлетворительным результатом испытания",
+      "code": "11.001",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "fe99f29f-f8c4-4d20-ab3a-c8389c8d6497",
+    "name": "Уведомление об увольнении в связи с сокращением численности или штата организации или в связи с ликвидацией организации",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "07044acb-6c08-48e3-ba72-02e1a3cf9d13",
+      "name": "Предупреждение о предстоящем увольнении в связи с ликвидацией организации, сокращением численности или штата работников",
+      "code": "11.011",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "92c47a2d-9b62-4e91-bb92-ff2e90ecaff5",
+    "name": "Уведомление работника о начале отпуска",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "391e8184-aacc-4ce7-b33c-43c2187d73cb",
+      "name": "Извещение о времени начала отпуска",
+      "code": "02.024",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "b97e661f-0e58-48db-8e2b-ef7e83946490",
+    "name": "Уведомление работника о привлечении к работе в выходной или нерабочий праздничный день и о праве отказа от такой работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7b61993f-ad49-4429-a3c2-ac1ab23f73a6",
+    "name": "Уведомление работника о привлечении к работе в ночное время и о праве отказа от такой работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "f7f060e8-58a9-48ee-807f-08614d7824b4",
+      "name": "Ознакомление работника работодателем со своим правом отказаться от работы в ночное время",
+      "code": "02.007",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "a94899e6-ebdd-4b01-b101-5e55f56c352e",
+    "name": "Уведомление работника о привлечении к сверхурочной работе и о праве отказа от такой работы",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "36d0edb2-d4ba-429e-b14f-95bee7612872",
+    "name": "Уведомление работника об изменении условий трудового договора в связи с изменением организационных или технологических условий труда",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "456d7cb6-c470-4b3e-995c-bfa657246b5d",
+      "name": "Уведомление работника о предстоящих изменениях определенных сторонами условий трудового договора, а также о причинах, вызвавших необходимость таких изменений",
+      "code": "10.009",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "413a0a30-8ddb-4f67-a41f-7fc07d1e1def",
+    "name": "Уведомление работника об увольнении в связи с истечением срока трудового договора",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "bf65f238-7a84-457e-8eb1-452263bbe71c",
+      "name": "Предупреждение работнику о прекращении трудового договора в связи с истечением срока его действия",
+      "code": "11.003",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "4f164e25-cf44-468c-a04d-0152c794054b",
+    "name": "Уведомление работника об электронной ТК",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "5c330b1b-2da3-4a55-a179-0e6f8b95e154",
+    "name": "Уведомление работника религиозной организации о расторжении трудового договора по основаниям, предусмотренным трудовым договором",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "760137f5-d1fd-4704-ad32-06fa0a10df08",
+    "name": "Уведомление работодателя об отмене дополнительной работы (по ч. 4 ст. 60.2 ТК РФ)",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "12fa89cd-5979-4ca4-bb34-cbb216c7cd4a",
+    "name": "Увольнение",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "e1ea3db6-49e7-4872-8b12-da8c1f0f47c0",
+      "name": "Согласие работника на расторжение с ним трудового договора",
+      "code": "11.008",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "52d7c21b-88d3-4d8c-915b-1b3dc7054c01",
+    "name": "Условия обработки персональных данных работников",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "e31ad5b2-a941-47b8-9a21-7bb74355898d",
+      "name": "Документы работодателя, устанавливающие порядок обработки персональных данных работников, а также об их правах и обязанностях в этой области",
+      "code": "09.005",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "0f39845a-ef9f-441c-8a1a-ecbf533c0014",
+    "name": "Ученический договор",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "4e20e0ff-2575-4448-94b2-feb17c87780a",
+      "name": "Ученический договор",
+      "code": "06.001",
+      "signingByEmployeeSesEnabled": false,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "9ada44c9-7fe6-4642-8fa5-741f3e515110",
+    "name": "Ходатайство о снятии дисциплинарного взыскания",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  },
+  {
+    "id": "7974a1ff-015e-4fb7-a732-fc83f20695ad",
+    "name": "Штатное расписание",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "externalId": null,
+    "mintrudDocumentType": {
+      "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+      "name": "Иные документы",
+      "code": "12.999",
+      "signingByEmployeeSesEnabled": true,
+      "substitutorCreationHintEnabled": false
+    },
+    "visible": true,
+    "version": 1
+  }
+]

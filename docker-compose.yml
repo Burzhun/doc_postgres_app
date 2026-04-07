@@ -1,0 +1,311 @@
+volumes:
+  kedo-db:
+  certbot-conf: # хранит сертификаты (/etc/letsencrypt)
+  certbot-www: # хранит challenge файлы
+  signoz-clickhouse:
+  signoz-data:
+  signoz-user-scripts:
+  signoz-zookeeper:
+
+networks:
+  kedo-network:
+    driver: bridge
+
+services:
+  app:
+    image: "${YC_REGISTRY}/api:latest"
+    container_name: app
+    environment:
+      - PORT=3000
+      - DB_HOST=db
+      - DB_USER=$DB_USER
+      - DB_PASSWORD=$DB_PASSWORD
+      - DB_NAME=$DB_NAME
+      - MAIL_SERVICE_LOGIN=$MAIL_SERVICE_LOGIN
+      - MAIL_SERVICE_PASSWORD=$MAIL_SERVICE_PASSWORD
+      - SMS_SERVICE_LOGIN=$SMS_SERVICE_LOGIN
+      - SMS_SERVICE_PASSWORD=$SMS_SERVICE_PASSWORD
+      - SMS_SERVICE_SENDER=$SMS_SERVICE_SENDER
+      - SALT_ROUNDS=$SALT_ROUNDS
+      - SESSION_SECRET=$SESSION_SECRET
+      - SESSION_NAME=$SESSION_NAME
+      - SESSION_MAX_AGE=$SESSION_MAX_AGE
+      - S3_ACCESS_KEY=$S3_ACCESS_KEY
+      - S3_SECRET_ACCESS_KEY=$S3_SECRET_ACCESS_KEY
+      - S3_REGION=$S3_REGION
+      - S3_BUCKET_NAME=$S3_BUCKET_NAME
+      - SES_SECRET_KEY=$SES_SECRET_KEY
+      - FRONTEND_HOST=$FRONTEND_HOST
+      - ASTRAL_PLATFORM_API_KEY=$ASTRAL_PLATFORM_API_KEY
+      - ASTRAL_PLATFORM_BASE_URL=$ASTRAL_PLATFORM_BASE_URL
+      - ASTRAL_POAS_API_KEY=$ASTRAL_POAS_API_KEY
+      - ASTRAL_POAS_BASE_URL=$ASTRAL_POAS_BASE_URL
+      - CONVERTER_SERVICE_HOST=converter-service
+      - CONVERTER_SERVICE_PORT=3001
+      - PRODUCTION_CALENDAR_KEY=$PRODUCTION_CALENDAR_KEY
+      - TELEGRAM_BOT_TOKEN=$TELEGRAM_BOT_TOKEN
+      - OTEL_EXPORTER_OTLP_ENDPOINT=http://signoz-otel-collector:4318
+      - OTEL_SERVICE_NAME=kedo-api
+    networks:
+      - kedo-network
+    depends_on:
+      db:
+        condition: service_healthy
+      converter-service:
+        condition: service_started
+    restart: always
+
+  db:
+    container_name: db
+    image: postgres:17
+    restart: always
+    environment:
+      - POSTGRES_USER=$DB_USER
+      - POSTGRES_PASSWORD=$DB_PASSWORD
+      - POSTGRES_DB=$DB_NAME
+    volumes:
+      - kedo-db:/var/lib/postgresql/data
+    networks:
+      - kedo-network
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: pg_isready -U admin -d db
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  nginx:
+    build:
+      context: ./nginx
+      dockerfile: Dockerfile
+      tags:
+        - api-nginx
+      args:
+        CONFIG_VERSION: ${CI_ENVIRONMENT_SLUG}
+    restart: always
+    container_name: nginx
+    depends_on:
+      - app
+    volumes:
+      - /home/$SSH_USER/frontend:/usr/share/nginx/html:ro
+      - certbot-conf:/etc/letsencrypt
+      - certbot-www:/var/www/certbot
+    ports:
+      - "80:80"
+      - "443:443"
+      - "8443:8443"
+    environment:
+      - NGINX_DOMAIN=${NGINX_DOMAIN}
+    networks:
+      - kedo-network
+
+  proxy-gost:
+    profiles: ["prod"]
+    image: "${YC_REGISTRY}/proxy-gost:latest"
+    restart: always
+    container_name: proxy-gost
+    networks:
+      - kedo-network
+
+  pdfa-validator:
+    image: "verapdf/rest:latest"
+    restart: always
+    container_name: pdfa-validator
+    ports:
+      - "8080:8080"
+      - "8081:8081"
+    networks:
+      - kedo-network
+
+  converter-service:
+    image: "${YC_REGISTRY}/converter-service:latest"
+    container_name: converter-service
+    restart: always
+    networks:
+      - kedo-network
+    ports:
+      - "3001:3001"
+      - "3011:3011"
+    depends_on:
+      pdfa-validator:
+        condition: service_started
+    environment:
+      - S3_ACCESS_KEY=$S3_ACCESS_KEY
+      - S3_SECRET_ACCESS_KEY=$S3_SECRET_ACCESS_KEY
+      - S3_REGION=$S3_REGION
+      - S3_BUCKET_NAME=$S3_BUCKET_NAME
+      - PDFA_VALIDATOR_SERVICE_BASE_URL=http://pdfa-validator:8080
+
+  init-clickhouse:
+    image: clickhouse/clickhouse-server:25.5.6
+    container_name: signoz-init-clickhouse
+    restart: on-failure
+    volumes:
+      - signoz-user-scripts:/var/lib/clickhouse/user_scripts/
+    command:
+      - bash
+      - -c
+      - |
+        version="v0.0.1"
+        node_os=$$(uname -s | tr '[:upper:]' '[:lower:]')
+        node_arch=$$(uname -m | sed s/aarch64/arm64/ | sed s/x86_64/amd64/)
+        echo "Fetching histogram-binary for $${node_os}/$${node_arch}"
+        cd /tmp
+        wget -O histogram-quantile.tar.gz "https://github.com/SigNoz/signoz/releases/download/histogram-quantile%2F$${version}/histogram-quantile_$${node_os}_$${node_arch}.tar.gz"
+        tar -xvzf histogram-quantile.tar.gz
+        mv histogram-quantile /var/lib/clickhouse/user_scripts/histogramQuantile
+    networks:
+      - kedo-network
+
+  signoz-zookeeper:
+    image: signoz/zookeeper:3.7.1
+    container_name: signoz-zookeeper
+    restart: unless-stopped
+    user: root
+    environment:
+      - ZOO_SERVER_ID=1
+      - ALLOW_ANONYMOUS_LOGIN=yes
+      - ZOO_AUTOPURGE_INTERVAL=1
+    healthcheck:
+      test: ["CMD-SHELL", "curl -s -m 2 http://localhost:8080/commands/ruok | grep error | grep null"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    volumes:
+      - signoz-zookeeper:/bitnami/zookeeper
+    networks:
+      - kedo-network
+
+  signoz-clickhouse:
+    image: clickhouse/clickhouse-server:25.5.6
+    container_name: signoz-clickhouse
+    restart: always
+    depends_on:
+      init-clickhouse:
+        condition: service_completed_successfully
+      signoz-zookeeper:
+        condition: service_healthy
+    environment:
+      - CLICKHOUSE_SKIP_USER_SETUP=1
+    volumes:
+      - signoz-clickhouse:/var/lib/clickhouse
+      - signoz-user-scripts:/var/lib/clickhouse/user_scripts/
+      - /home/$SSH_USER/signoz-config/clickhouse-config/cluster.xml:/etc/clickhouse-server/config.d/cluster.xml
+      - /home/$SSH_USER/signoz-config/clickhouse-config/users.xml:/etc/clickhouse-server/users.xml
+      - /home/$SSH_USER/signoz-config/clickhouse-config/custom-function.xml:/etc/clickhouse-server/custom-function.xml
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "0.0.0.0:8123/ping"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 262144
+        hard: 262144
+    networks:
+      - kedo-network
+
+  signoz-telemetrystore-migrator:
+    image: signoz/signoz-otel-collector:${SIGNOZ_OTELCOL_TAG:-v0.144.2}
+    container_name: signoz-telemetrystore-migrator
+    restart: on-failure
+    depends_on:
+      signoz-clickhouse:
+        condition: service_healthy
+    environment:
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_DSN=tcp://signoz-clickhouse:9000
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_CLUSTER=cluster
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_REPLICATION=true
+      - SIGNOZ_OTEL_COLLECTOR_TIMEOUT=10m
+    entrypoint:
+      - /bin/sh
+    command:
+      - -c
+      - |
+        /signoz-otel-collector migrate bootstrap &&
+        /signoz-otel-collector migrate sync up &&
+        /signoz-otel-collector migrate async up
+    networks:
+      - kedo-network
+
+  signoz:
+    image: signoz/signoz:${SIGNOZ_TAG:-v0.115.0}
+    container_name: signoz
+    restart: always
+    depends_on:
+      signoz-clickhouse:
+        condition: service_healthy
+    environment:
+      - SIGNOZ_ALERTMANAGER_PROVIDER=signoz
+      - SIGNOZ_TELEMETRYSTORE_CLICKHOUSE_DSN=tcp://signoz-clickhouse:9000
+      - SIGNOZ_SQLSTORE_SQLITE_PATH=/var/lib/signoz/signoz.db
+      - SIGNOZ_TOKENIZER_JWT_SECRET=${SIGNOZ_JWT_SECRET:-secret}
+    volumes:
+      - signoz-data:/var/lib/signoz
+    healthcheck:
+      test: ["CMD", "wget", "--spider", "-q", "localhost:8080/api/v1/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+    networks:
+      - kedo-network
+
+  signoz-otel-collector:
+    image: signoz/signoz-otel-collector:${SIGNOZ_OTELCOL_TAG:-v0.144.2}
+    container_name: signoz-otel-collector
+    restart: always
+    depends_on:
+      signoz-clickhouse:
+        condition: service_healthy
+    entrypoint:
+      - /bin/sh
+    command:
+      - -c
+      - |
+        /signoz-otel-collector migrate sync check &&
+        /signoz-otel-collector --config=/etc/otel-collector-config.yaml --manager-config=/etc/manager-config.yaml --copy-path=/var/tmp/collector-config.yaml
+    environment:
+      - OTEL_RESOURCE_ATTRIBUTES=host.name=signoz-host,os.type=linux
+      - LOW_CARDINAL_EXCEPTION_GROUPING=false
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_DSN=tcp://signoz-clickhouse:9000
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_CLUSTER=cluster
+      - SIGNOZ_OTEL_COLLECTOR_CLICKHOUSE_REPLICATION=true
+      - SIGNOZ_OTEL_COLLECTOR_TIMEOUT=10m
+    ports:
+      - "4317:4317"
+      - "4318:4318"
+    volumes:
+      - /home/$SSH_USER/signoz-config/otel-collector-config.yaml:/etc/otel-collector-config.yaml
+      - /home/$SSH_USER/signoz-config/otel-collector-opamp-config.yaml:/etc/manager-config.yaml
+    networks:
+      - kedo-network
+
+  certbot:
+    image: certbot/certbot:latest
+    container_name: certbot
+    volumes:
+      - certbot-conf:/etc/letsencrypt
+      - certbot-www:/var/www/certbot
+    environment:
+      - NGINX_DOMAIN=${NGINX_DOMAIN}
+      - CERTBOT_EMAIL=${CERTBOT_EMAIL}
+    entrypoint: /bin/sh -c "
+      trap exit TERM;
+      if [ ! -f /etc/letsencrypt/live/${NGINX_DOMAIN}/fullchain.pem ]; then
+      certbot certonly --webroot -w /var/www/certbot
+      -d ${NGINX_DOMAIN}
+      --email ${CERTBOT_EMAIL}
+      --agree-tos
+      --non-interactive;
+      fi;
+      while :; do
+      certbot renew --deploy-hook 'touch /var/www/certbot/.nginx-reload';
+      sleep 12h & wait $${!};
+      done"
+    networks:
+      - kedo-network
+    depends_on:
+      - nginx
+    restart: unless-stopped

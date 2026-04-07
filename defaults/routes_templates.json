@@ -1,0 +1,200 @@
+[
+  {
+    "name": "Подписание приказа",
+    "active": true,
+    "signingObjectType": "DOCUMENT",
+    "stages": [
+      {
+        "order": 1,
+        "type": "EMPLOYER",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "QES",
+        "placeholder": "Согласование руководителем",
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "SELECTABLE",
+        "completeCondition": "ALL",
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "CLOUD_NQES",
+        "placeholder": "Ознакомление работником",
+        "required": true,
+        "multipleSigners": true
+      }
+    ]
+  },
+  {
+    "name": "Подписание документов с работником",
+    "active": true,
+    "signingObjectType": "DOCUMENT",
+    "stages": [
+      {
+        "order": 1,
+        "type": "EMPLOYER",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "QES",
+        "placeholder": "Подписание руководителем",
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "SELECTABLE",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "CLOUD_NQES",
+        "placeholder": "Подписание работником",
+        "required": true,
+        "multipleSigners": false
+      }
+    ]
+  },
+  {
+    "name": "Лист ознакомления с документом",
+    "active": true,
+    "signingObjectType": "DOCUMENT",
+    "stages": [
+      {
+        "order": 1,
+        "type": "EMPLOYER",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "QES",
+        "placeholder": "Подпись руководителя",
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "SELECTABLE",
+        "completeCondition": "ALL",
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "REVIEW",
+        "signingType": "SES",
+        "placeholder": "Ознакомление с сотрудниками",
+        "required": true,
+        "multipleSigners": true
+      }
+    ]
+  },
+  {
+    "name": "Лист согласования с документом",
+    "active": true,
+    "signingObjectType": "DOCUMENT",
+    "stages": [
+      {
+        "order": 1,
+        "type": "EMPLOYER",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "QES",
+        "placeholder": "Утверждение руководителем",
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "SELECTABLE",
+        "completeCondition": "ALL",
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "APPROVING",
+        "signingType": "SES",
+        "placeholder": "Согласование сотрудниками",
+        "required": true,
+        "multipleSigners": true
+      }
+    ]
+  },
+  {
+    "name": "Согласование",
+    "active": true,
+    "signingObjectType": "DOCUMENT",
+    "stages": [
+      {
+        "order": 1,
+        "type": "SELECTABLE",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "SES",
+        "placeholder": "Согласование",
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "HR",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "REVIEW",
+        "signingType": "SES",
+        "placeholder": "Ознакомление кадровиком",
+        "required": true,
+        "multipleSigners": false
+      }
+    ]
+  },
+  {
+    "name": "Заявитель УНЭП > Кадровик (согл.) > Руководитель УКЭП",
+    "active": true,
+    "signingObjectType": "APPLICATION",
+    "stages": [
+      {
+        "order": 1,
+        "type": "CREATOR",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "CLOUD_NQES",
+        "placeholder": null,
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 2,
+        "type": "HR",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "APPROVING",
+        "signingType": "SES",
+        "placeholder": null,
+        "required": true,
+        "multipleSigners": false
+      },
+      {
+        "order": 3,
+        "type": "EMPLOYER",
+        "completeCondition": null,
+        "responsibleEnabled": false,
+        "canDeleteBeforeStageCompleted": false,
+        "actionType": "SIGNING",
+        "signingType": "QES",
+        "placeholder": null,
+        "required": true,
+        "multipleSigners": false
+      }
+    ]
+  }
+]

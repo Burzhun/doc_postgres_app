@@ -1,0 +1,145 @@
+stages:
+  - test
+  - build
+  - deploy
+
+test:
+  when: manual
+  stage: test
+  image: node:20
+  script:
+    - npm install -g pnpm
+    - pnpm install --frozen-lockfile
+    - pnpm test
+
+.build-template:
+  when: manual
+  image: docker:27.0
+  stage: build
+  variables:
+    # these values may need to be different if using TLS, k8s, etc.
+    # You can alternatively set defaults in your runner config
+    DOCKER_TLS_CERTDIR: ''
+    DOCKER_HOST: 'tcp://docker:2375'
+  services:
+    - docker:dind
+  before_script:
+    - docker system prune -af --volumes || true
+    - docker builder prune -af || true
+    # установка Yandex Cloud CLI и логин
+    - apk add -q --no-cache bash curl
+    - curl -f -s -LO https://storage.yandexcloud.net/yandexcloud-yc/install.sh
+    - bash install.sh -i /usr/local/yandex-cloud -n
+    - ln -s /usr/local/yandex-cloud/bin/yc /usr/local/bin/yc
+    # устанавливаем ключ сервисного аккаунта
+    - yc config set service-account-key $(echo $YC_KEY)
+    # устанавливаем ID облака
+    - yc config set cloud-id $YC_CLOUD_ID
+    # устанавливаем ID каталога
+    - yc config set folder-id $YC_FOLDER_ID
+    # настраиваем подключение к Yandex Cloud Registry
+    - cat $YC_KEY | docker login --username json_key --password-stdin cr.yandex
+  script:
+    # собираем образ
+    - docker build --no-cache --rm -t $YC_REGISTRY/api:latest -f Dockerfile .
+    # отправляем образ в registry
+    - docker push $YC_REGISTRY/api:latest
+    - docker rmi $YC_REGISTRY/api:latest || true
+  after_script:
+    - docker system prune -af --volumes
+    - docker builder prune -af
+
+build:dev:
+  extends: .build-template
+  environment:
+    name: dev
+
+build:demo:
+  extends: .build-template
+  environment:
+    name: demo
+
+build:prod:
+  extends: .build-template
+  only:
+    - main
+  environment:
+    name: prod
+
+.deploy-template:
+  when: manual
+  image: docker:27.0
+  stage: deploy
+  variables:
+    # these values may need to be different if using TLS, k8s, etc.
+    # You can alternatively set defaults in your runner config
+    DOCKER_TLS_CERTDIR: ''
+    DOCKER_HOST: 'tcp://docker:2375'
+  services:
+    - docker:dind
+  before_script:
+    - docker system prune -af --volumes || true
+    # установка Yandex Cloud CLI и логин
+    - apk add -q --no-cache bash curl
+    - curl -f -s -LO https://storage.yandexcloud.net/yandexcloud-yc/install.sh
+    - bash install.sh -i /usr/local/yandex-cloud -n
+    - ln -s /usr/local/yandex-cloud/bin/yc /usr/local/bin/yc
+    # устанавливаем ключ сервисного аккаунта
+    - yc config set service-account-key $(echo $YC_KEY)
+    # устанавливаем ID облака
+    - yc config set cloud-id $YC_CLOUD_ID
+    # устанавливаем ID каталога
+    - yc config set folder-id $YC_FOLDER_ID
+    # настраиваем подключение к Yandex Cloud Registry
+    - cat $YC_KEY | docker login --username json_key --password-stdin cr.yandex
+  script:
+    # обновляем контейнер и прокидываем переменные окружения
+    - unset DOCKER_HOST # DOCKER_HOST variable could overwrites docker context, so unsetting it
+    - chmod 400 $SSH_PRIVATE_KEY # Set the right permission for the key file
+    - eval "$(ssh-agent -s)" # Running ssh-agent
+    - ssh-add $SSH_PRIVATE_KEY # Adding the key to the agent
+    - echo "CHECKING IF KEY WAS ADDED" && ssh-add -l # Checking key was added correctly
+    - echo "StrictHostKeyChecking no" >> $(find /etc -iname ssh_config) # Avoiding host check by changing the global configuration of ssh client
+    # копируем конфиги SigNoz на удалённый сервер
+    - ssh $SSH_USER@$SSH_IP "mkdir -p ~/signoz-config/clickhouse-config"
+    - scp otel-collector-config.yaml otel-collector-opamp-config.yaml $SSH_USER@$SSH_IP:~/signoz-config/
+    - scp clickhouse-config/cluster.xml clickhouse-config/users.xml clickhouse-config/custom-function.xml $SSH_USER@$SSH_IP:~/signoz-config/clickhouse-config/
+    - docker context create remote --docker "host=ssh://$SSH_USER@$SSH_IP" # Creating the new ssh context
+    - docker context use remote # Using the remote created context
+    - |
+      if [ "$CI_ENVIRONMENT_NAME" = "prod" ]; then
+        docker --context remote compose --profile prod down app converter-service nginx certbot signoz signoz-otel-collector --remove-orphans
+        docker --context remote image rm api-nginx -f
+        docker --context remote compose --profile prod pull
+        docker --context remote compose --profile prod up -d
+      else
+        docker --context remote compose down app converter-service nginx certbot signoz signoz-otel-collector --remove-orphans
+        docker --context remote image rm api-nginx -f
+        docker --context remote compose pull
+        docker --context remote compose up -d
+      fi
+    - docker --context remote image prune -f
+    - docker system prune -af --volumes || true
+
+deploy:dev:
+  extends: .deploy-template
+  environment:
+    name: dev
+  dependencies:
+    - build:dev
+
+deploy:demo:
+  extends: .deploy-template
+  environment:
+    name: demo
+  dependencies:
+    - build:demo
+
+deploy:prod:
+  extends: .deploy-template
+  only:
+    - main
+  environment:
+    name: prod
+  dependencies:
+    - build:prod

@@ -1,0 +1,870 @@
+[
+  {
+    "id": "3a1170fe-bb89-4db5-9e3e-0dcab8fecd7f",
+    "name": "Приложение к трудовому договору либо отдельное соглашение к нему о недостающих условиях трудового договора",
+    "code": "01.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a235240e-dbdf-4aed-9ed4-b92ea54df770",
+    "name": "Приглашение на работу в порядке перевода от другого работодателя",
+    "code": "01.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "154beb3a-80fd-4d81-8cb3-78f4c14f0115",
+    "name": "Требование лица, которому отказано в заключении трудового договора",
+    "code": "01.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "821e9e8c-1c21-40bd-92d7-59bd1a25581a",
+    "name": "Причина отказа в заключении трудового договора",
+    "code": "01.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b8108587-48cb-4383-aa4a-2b490a6ed870",
+    "name": "Заявление об отсутствии трудовой книжки",
+    "code": "01.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "5dea9e86-fec6-44e4-b303-8d70d09ce3f4",
+    "name": "Трудовой договор",
+    "code": "01.006",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "d104f9bf-09bc-4250-bd42-587ff71d77c8",
+    "name": "Приглашение работника на работу",
+    "code": "01.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6ffaa792-ea34-4188-bf58-4da3e3f6e04f",
+    "name": "Дополнительное соглашение к трудовому договору, являющееся его неотъемлемой частью",
+    "code": "01.008",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "416f5dd9-087a-4326-b910-ab05ccae68db",
+    "name": "Локальный нормативный акт, непосредственно связанный с трудовой деятельностью",
+    "code": "01.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "266ca8f0-cb6c-403f-bfb4-ea995be80936",
+    "name": "Ознакомление с локальным нормативным актом, непосредственно связанным с трудовой деятельностью",
+    "code": "01.010",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "fa77a2b3-67a4-4d5f-92d8-4221f85952cb",
+    "name": "Ознакомление спортсменов, тренеров с нормами, правилами, в том числе антидопинговыми, положениями (регламентами), условиями договоров работодателя в части, непосредственно связанной с трудовой деятельностью спортсменов, тренеров",
+    "code": "01.011",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b814ba48-1c01-40b3-a41a-0f5efcd97a5f",
+    "name": "Заявление работника о продлении срока действия срочного трудового договора",
+    "code": "01.012",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "7a8af787-f31e-4390-851f-388a6af3b0a4",
+    "name": "Соглашение сторон о продлении действия срочного трудового договора",
+    "code": "01.013",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "18753ea6-175b-4856-ab0c-85c325965d4b",
+    "name": "Согласие работника о выполнении им дополнительной работы",
+    "code": "02.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6751f04b-1664-4263-9bbc-d9f4a694f119",
+    "name": "Отказ от выполнения дополнительной работы",
+    "code": "02.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6930b94f-36da-463d-bf44-2762521735ce",
+    "name": "Отмена поручения о выполнении дополнительной работы",
+    "code": "02.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b2520938-4e55-45ee-824f-5e307ebdec3c",
+    "name": "Согласие работника, оформленное путем заключения отдельного соглашения к трудовому договору, на увеличение продолжительности рабочего времени",
+    "code": "02.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "41810721-a2b0-4104-ae02-372ca3e7549f",
+    "name": "Согласие работника, оформленное путем заключения отдельного соглашения к трудовому договору, на увеличение максимально допустимой продолжительности ежедневной работы (смены)",
+    "code": "02.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "2c91c70d-a9ff-4ca1-94a5-2d7c12c45aab",
+    "name": "Согласие работника на привлечение к работе в ночное время, незапрещенной ему по состоянию здоровья в соответствии с медицинским заключением",
+    "code": "02.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "f7f060e8-58a9-48ee-807f-08614d7824b4",
+    "name": "Ознакомление работника работодателем со своим правом отказаться от работы в ночное время",
+    "code": "02.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "f2121a66-b273-4edd-b2d9-8942b8bac59e",
+    "name": "Согласие работника на привлечение его к сверхурочной работе",
+    "code": "02.008",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "be48b42d-3228-4f5f-b6ea-01270f88c1ad",
+    "name": "Согласие работника на привлечение его к сверхурочной работе, незапрещенной ему по состоянию здоровья в соответствии с медицинским заключением",
+    "code": "02.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "1c70b1b9-52ef-4513-86bd-36878a14d77d",
+    "name": "Согласие работника на привлечение его к работе в выходные и нерабочие праздничные дни",
+    "code": "02.010",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9ff2dce9-9c89-488a-9b0b-cd38c4bf32e1",
+    "name": "Распоряжение работодателя о привлечении работника к работе в выходные и нерабочие праздничные дни",
+    "code": "02.011",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "048101f2-9100-425f-b05a-761fa5632251",
+    "name": "Согласие работника, оформленное путем заключения отдельного соглашения к трудовому договору, о замене части ежегодного дополнительного оплачиваемого отпуска отдельно устанавливаемой денежной компенсацией",
+    "code": "02.012",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a594b011-ad1d-49ba-a567-0e3bde80416e",
+    "name": "Заявление работника о переносе ежегодного оплачиваемого отпуска на другой срок",
+    "code": "02.013",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "43aaf454-e636-4a04-a152-5237065d29e1",
+    "name": "Заявление работника о замене части ежегодного оплачиваемого отпуска, превышающей 28 календарных дней, денежной компенсацией",
+    "code": "02.014",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a1ca5adc-a9d5-4c4c-b71c-989e87fbbef7",
+    "name": "Заявление работника о предоставлении отпуска без сохранения заработной платы",
+    "code": "02.015",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": true
+  },
+  {
+    "id": "626a67d8-6df4-46e8-9eca-9fcb40f16c35",
+    "name": "Ознакомление с правом отказаться от работы выходные и нерабочие праздничные дни",
+    "code": "02.016",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "14f3fbfe-c688-417d-8eca-1664cf55f61b",
+    "name": "Ознакомление работника работодателем со своим правом отказаться от направления в служебную командировку",
+    "code": "02.017",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "57421f28-1f9b-426e-8722-b8e02eefaf4e",
+    "name": "Согласие работника на направление его в служебную командировку",
+    "code": "02.018",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "ea09088e-0ef2-4342-bee1-83ab87359d58",
+    "name": "Заявление о предоставлении дополнительных оплачиваемых выходных дней для ухода за детьми-инвалидами",
+    "code": "02.019",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": true
+  },
+  {
+    "id": "786032ac-6d78-4dd8-a62a-0abb723edee2",
+    "name": "Заявление о присоединении к ежегодному оплачиваемому отпуску или использовании отдельно полностью либо по частям ежегодного дополнительного отпуска без сохранения заработной платы",
+    "code": "02.020",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "189eccf2-c5e0-4ac2-896d-da3024b8738c",
+    "name": "Заявление о предоставлении дополнительного выходного дня без сохранения заработной платы",
+    "code": "02.021",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "c88d6ebf-956c-40aa-be82-812c9c031347",
+    "name": "Извещение работодателя работником об отказе от выполнения работы",
+    "code": "02.022",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "619e5eb7-638f-4a1d-afe6-f176a90865b3",
+    "name": "Ознакомление с правом отказаться от сверхурочной работы",
+    "code": "02.023",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "391e8184-aacc-4ce7-b33c-43c2187d73cb",
+    "name": "Извещение о времени начала отпуска",
+    "code": "02.024",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "fe46bb25-369a-4288-a4ad-1735f074745c",
+    "name": "Правила внутреннего трудового распорядка",
+    "code": "02.025",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "cdf353bc-a69a-4aaf-b08e-0691787dec96",
+    "name": "Ознакомление с правилами внутреннего трудового распорядка",
+    "code": "02.026",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b131c502-c386-4ac0-a107-830bde1fc82f",
+    "name": "Соглашение, прилагаемое к трудовому договору, о конкретизации материальной ответственности сторон этого договора",
+    "code": "03.001",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "63b84c24-9209-406f-93c4-e7c5fddeadc8",
+    "name": "Специальный договор о вверении работнику ценностей",
+    "code": "03.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "686522be-6002-4b33-92de-2d6c7a15cb2d",
+    "name": "Договор о полной индивидуальной материальной ответственности",
+    "code": "03.003",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "483debdc-d69e-4a74-b708-57d4ffab5bce",
+    "name": "Договор о коллективной (бригадной) материальной ответственности",
+    "code": "03.004",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "81afe465-6ffa-4d10-8b04-f1b3ff13fac0",
+    "name": "Объяснение для установления причины возникновения ущерба",
+    "code": "03.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "c8b99e05-36bb-4b67-b52e-8ff7153fd36c",
+    "name": "Обязательство о добровольном возмещении ущерба",
+    "code": "03.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "65e9aa89-a000-4077-9f89-db580630bc9e",
+    "name": "Заявление работника о производстве оплаты труда в иной форме",
+    "code": "04.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "dd434de8-57a5-48e2-9d7a-36e66953c1e7",
+    "name": "Извещение работника работодателем при выплате заработной платы",
+    "code": "04.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "53d46af1-27f5-477d-8df2-068bd1b6d59e",
+    "name": "Сообщение работодателю об изменении реквизитов для перевода заработной платы",
+    "code": "04.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "1d58a799-7bdd-41de-8486-6f2b5d88bd07",
+    "name": "Извещение работодателя работником о приостановке работы на весь период до выплаты задержанной суммы",
+    "code": "04.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "364b364f-283f-4d35-b03b-ad9dddf685ef",
+    "name": "Уведомление о готовности произвести выплату задержанной заработной платы",
+    "code": "04.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b96ffb66-0c03-42ff-a427-a9e1f680bbbc",
+    "name": "Соглашение сторон трудового договора о размере возмещения расходов",
+    "code": "04.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "fc0807ea-3113-49f2-bb3d-82a87fda6cf2",
+    "name": "Заявление работника об освобождении от работы для прохождения диспансеризации",
+    "code": "05.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9de607f2-bf35-4c0b-ad66-fcaa7c483ef3",
+    "name": "Заявление о замене молока или других равноценных пищевых продуктов компенсационной выплатой",
+    "code": "05.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "36bcf718-01e8-485c-95ff-0ff2bdda57fd",
+    "name": "Заявление о замене компенсационной выплаты на молоко или другие равноценные пищевые продукты",
+    "code": "05.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6d17f6c9-023e-465b-966d-26f809f5e283",
+    "name": "Заявление о замене выдачи молока на выдачу равноценных пищевых продукты",
+    "code": "05.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "ec1c3197-689d-4c48-a8e5-7d7a97e5f174",
+    "name": "Заявление о замене выдачи равноценных пищевых продукты на выдачу молока",
+    "code": "05.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "fa7b3b9b-bf01-404e-b06f-fd1955add0a1",
+    "name": "Согласие работника об информировании о результатах расследования несчастного случая, происшедшего с ним при выполнении работы по совместительству, работодателя по месту основной работы",
+    "code": "05.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "4e20e0ff-2575-4448-94b2-feb17c87780a",
+    "name": "Ученический договор",
+    "code": "06.001",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "0a19afd3-a33d-4841-91b9-8b1c46400e57",
+    "name": "Согласие работника на направление его для прохождение независимой оценки квалификации",
+    "code": "06.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "f2c5a85f-558c-470c-88e5-ae0cb24aa25e",
+    "name": "Мотивированное предложение о временном приостановлении действия отдельных положений соглашения в отношении работодателя",
+    "code": "07.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b30787f6-4166-4884-9144-a285f33f9e86",
+    "name": "Мотивированный отказ присоединиться к отраслевому соглашению",
+    "code": "07.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "54b44409-9660-4595-8668-9b4fda9e1b51",
+    "name": "Сообщение работодателя выборному органу первичной профсоюзной организации о принятии решения о сокращении численности или штата работников и возможном расторжении трудовых договоров с работниками",
+    "code": "07.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "232d15af-80bd-471d-b0aa-8d936756caea",
+    "name": "Мотивированный отказ присоединиться к региональному соглашению о минимальной заработной плате",
+    "code": "07.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "f5576bf7-5dc2-4386-8352-49fc56e1b6fb",
+    "name": "Заявление работника на перечисление членского профсоюзного взноса или денежных средств на счет(а) профсоюзной организации",
+    "code": "07.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "03d44303-3dd7-4476-a0dd-f9c180f7b398",
+    "name": "Мотивированное мнение",
+    "code": "07.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b8ce5d62-5680-4f70-8f47-bedddf1d6b4c",
+    "name": "Требования, выдвинутые работниками и (или) представительным органом работников",
+    "code": "07.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "5d24be17-5a49-4ce6-9143-3876807c6bb4",
+    "name": "Решение по рассмотрению требований работников",
+    "code": "07.008",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "639e4059-b8e6-4fa4-af98-2f440ac706fe",
+    "name": "Решение по рассмотрению требований профессиональных союзов (их объединений)",
+    "code": "07.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "1cf08404-907a-4b77-80b8-60479c1e845a",
+    "name": "Согласованное решение, принятое сторонами коллективного трудового спора",
+    "code": "07.010",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a93c9913-a572-4513-b5bd-b007c35c7705",
+    "name": "Решение трудового арбитража по урегулированию коллективного трудового спора",
+    "code": "07.011",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "c87b3f76-f993-4f77-86c5-25af3493c92c",
+    "name": "Соглашение об урегулировании коллективного трудового спора",
+    "code": "07.012",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "748a7f5e-ab60-4b92-a49c-5e7799cae824",
+    "name": "Предупреждение о проведение предупредительной забастовки",
+    "code": "07.013",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "064b572d-4f71-42cf-8ae1-2ce02650c7da",
+    "name": "Предупреждение о возобновлении забастовки",
+    "code": "07.014",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "eaa479ab-e6e4-40a4-9b0a-89ad019c5312",
+    "name": "Заявление о начале простоя",
+    "code": "07.015",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "44cb26ce-674e-4781-bb74-e0979ef70372",
+    "name": "Коллективный договор",
+    "code": "07.016",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "da930b33-9829-4405-b78f-e70a42d7d634",
+    "name": "Соглашение по итогам коллективных переговоров",
+    "code": "07.017",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "254b88ab-1c52-4ecc-945e-5725ab7dd255",
+    "name": "Решение представительного органа работников",
+    "code": "07.018",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "e1b34e9f-4fe5-421a-b97e-23479c167707",
+    "name": "Арбитражное соглашение",
+    "code": "08.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "fae959d8-547c-4aa3-b44e-9fc9e78258f1",
+    "name": "Предложение о создании комиссии по трудовым спорам",
+    "code": "08.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "8aa62f1e-926f-40cc-84f0-0f4700eb00d4",
+    "name": "Заявление работника о рассмотрение спора в его отсутствие или его представителя",
+    "code": "08.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9381849e-7786-4ba1-bc6b-a0ed60ed0b76",
+    "name": "Ознакомление с правилами арбитража (третейского разбирательства)",
+    "code": "08.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "c6980d00-de43-4c33-b936-42b3ce3c06d0",
+    "name": "Протокол заседания комиссии по трудовым спорам",
+    "code": "08.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "48528cef-094f-4bcb-87b9-555257e898b2",
+    "name": "Решение комиссии по трудовым спорам",
+    "code": "08.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "0b8de170-4ed5-4cc9-9b9b-d45eb55af085",
+    "name": "Согласие работника на получение его персональных данных у третьей стороны",
+    "code": "09.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "19a9b93e-a2a9-4f44-b8bd-1e2f4ffc42c6",
+    "name": "Согласие работника на сообщение его персональных данных третьей стороне",
+    "code": "09.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9808d569-5e62-44e7-8724-c29e0f15e90a",
+    "name": "Согласие работника на сообщение его персональных данных в коммерческих целях",
+    "code": "09.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "7d20f2d2-23b9-4306-a433-bf053119cd61",
+    "name": "Заявление работника о своем несогласии с отказом работодателя исключить или исправить его персональные данные с соответствующим обоснованием такого несогласия",
+    "code": "09.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "e31ad5b2-a941-47b8-9a21-7bb74355898d",
+    "name": "Документы работодателя, устанавливающие порядок обработки персональных данных работников, а также об их правах и обязанностях в этой области",
+    "code": "09.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "960743fd-a3e0-4a95-9f89-17c238ed23f3",
+    "name": "Соглашение об изменении определенных сторонами условий трудового договора",
+    "code": "10.001",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "df155b15-7c13-4c95-a767-09602d9a4986",
+    "name": "Согласие на перевод на другую работу",
+    "code": "10.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "70c5906c-b7b5-4f17-be3c-8d3d08c9adc3",
+    "name": "Просьба о переводе на постоянную работу к другому работодателю",
+    "code": "10.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a9750589-5d3f-4060-bfdb-59c83df75e5a",
+    "name": "Согласие на перевод на постоянную работу к другому работодателю",
+    "code": "10.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "8c651296-7ae5-4309-b671-4ddc7bbd3d72",
+    "name": "Соглашение сторон о временном переводе на другую работу у того же работодателя",
+    "code": "10.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a1015be0-d8cd-4cf5-8446-6cefadf6c4ae",
+    "name": "Согласие работника на перевод на работу, требующую более низкой квалификации",
+    "code": "10.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "998f2ad6-6439-4198-a2da-ec3dabf5a806",
+    "name": "Согласие работника на перевод на другую имеющуюся у работодателя работу, не противопоказанную работнику по состоянию здоровья",
+    "code": "10.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "19465aa7-30dd-4dfe-9e69-5b2748def451",
+    "name": "Согласие работника, нуждающегося в соответствии с медицинским заключением во временном или в постоянном переводе на другую работу, на отстранение от работы на срок, определяемый соглашением сторон, в связи с отказом от перевода либо отсутствием у работодателя соответствующей работы",
+    "code": "10.008",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "456d7cb6-c470-4b3e-995c-bfa657246b5d",
+    "name": "Уведомление работника о предстоящих изменениях определенных сторонами условий трудового договора, а также о причинах, вызвавших необходимость таких изменений",
+    "code": "10.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "ff3b3783-f7d8-4cf3-8cf6-c13f81e30533",
+    "name": "Предложение работнику о другой имеющейся у работодателя работы",
+    "code": "10.010",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "885b3646-2ec5-4b89-9f4b-b22f4cb18a7b",
+    "name": "Предупреждение работнику об изменении определенных сторонами условий трудового договора",
+    "code": "10.011",
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9b49124f-94ae-4fa8-88b4-8b12c9755d44",
+    "name": "Согласие на перевод к другому работодателю",
+    "code": "10.012",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6d6bdb08-63e9-400b-ac56-f11c32738362",
+    "name": "Согласие работника на предоставление другой равноценной работы (должности) у того же работодателя",
+    "code": "10.013",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "6578f457-ff08-4184-8df6-5d3f10c2ec59",
+    "name": "Предупреждение о расторжении трудового договора в связи с неудовлетворительным результатом испытания",
+    "code": "11.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "377bf2e2-5ed1-4418-929f-860ddc98702f",
+    "name": "Предупреждение о расторжении трудового договора по собственному желанию",
+    "code": "11.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "bf65f238-7a84-457e-8eb1-452263bbe71c",
+    "name": "Предупреждение работнику о прекращении трудового договора в связи с истечением срока его действия",
+    "code": "11.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "33d5609a-55c1-4ee2-8b19-0c7ba6b4b8e7",
+    "name": "Заявление работника о выдаче документов, связанных с работой",
+    "code": "11.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "0610cff2-8f08-4ab1-aa7f-f643f6c912ae",
+    "name": "Обращение работника о неполучении трудовой книжки / сведений о трудовой деятельности у данного работодателя после увольнения",
+    "code": "11.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "5ff333ab-7049-4f8c-9407-f976a52f4aa0",
+    "name": "Заявление работника о предоставлении ему с последующим увольнением неиспользованных отпусков",
+    "code": "11.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "b97b72a8-6bd7-4b2b-bca8-5306361bfcaf",
+    "name": "Обращение уволенного работника за выплатой среднего месячного заработка за период трудоустройства",
+    "code": "11.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "e1ea3db6-49e7-4872-8b12-da8c1f0f47c0",
+    "name": "Согласие работника на расторжение с ним трудового договора",
+    "code": "11.008",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "3dba005d-3f17-4012-b51d-c1e6a8379c62",
+    "name": "Предупреждение работника о досрочном расторжении трудового договора",
+    "code": "11.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "d2a3b661-2d67-43ad-8635-2ce385595334",
+    "name": "Предупреждение работнику о прекращении трудового договора по совместительству, заключенного на неопределенный срок",
+    "code": "11.010",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "07044acb-6c08-48e3-ba72-02e1a3cf9d13",
+    "name": "Предупреждение о предстоящем увольнении в связи с ликвидацией организации, сокращением численности или штата работников",
+    "code": "11.011",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "2df755e2-25f4-4f98-8cf1-97dc470d98ba",
+    "name": "Предупреждение работнику о прекращении трудового договора",
+    "code": "11.012",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "344e9419-db77-4a79-bbb4-a5048e161d33",
+    "name": "Решение о согласии или несогласии с увольнением",
+    "code": "11.013",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "aa6e6c7a-78a2-4617-8d4b-b7af1daf0fd1",
+    "name": "Заявление о выдаче документов, связанных с работой, и их копий",
+    "code": "12.001",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "9305679f-354c-4dc8-b4d0-0c5594d5d9b4",
+    "name": "Заявление о предоставлении сведений о трудовой деятельности",
+    "code": "12.002",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "67ff44ae-764d-441e-8159-1c899522ac30",
+    "name": "Заявление о неверной или неполной информации в сведениях о трудовой деятельности",
+    "code": "12.003",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "14301854-58cc-41b3-943f-eaee7140f566",
+    "name": "Объяснение работника",
+    "code": "12.004",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "7de9d4bc-901d-4324-9503-3dd5deb24b12",
+    "name": "Заявление дистанционного работника о предоставлении оформленного надлежащим образом экземпляра трудового договора или дополнительного соглашения к трудовому договору на бумажном носителе",
+    "code": "12.005",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "cae67d53-18d8-49a4-b0b4-9969252ca42b",
+    "name": "Согласие на направление в спортивные сборные команды Российской Федерации",
+    "code": "12.006",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "0110e838-a94d-4228-807d-23f340977302",
+    "name": "Сообщение работодателю о прекращении гражданства Российской Федерации или о приобретении гражданства (подданства) иностранного государства либо получении вида на жительство или иного документа, подтверждающего право на постоянное проживание гражданина Российской Федерации на территории иностранного государства",
+    "code": "12.007",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "cf7bd4a3-e493-4421-b59a-5328037d59b0",
+    "name": "Приказ (распоряжение) работодателя о применении дисциплинарного взыскания",
+    "code": "12.008",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "3f08cb25-78ad-4399-b7a1-43828ab63342",
+    "name": "Согласие работника, оформленное путем заключения отдельного соглашения к трудовому договору, на замену государственных гарантий и компенсаций денежной компенсацией",
+    "code": "12.009",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  },
+  {
+    "id": "a90ac3f3-0fa5-4166-97b7-c18b8a7fe5f5",
+    "name": "Иные документы",
+    "code": "12.999",
+    "signingByEmployeeSesEnabled": true,
+    "substitutorCreationHintEnabled": false
+  }
+]

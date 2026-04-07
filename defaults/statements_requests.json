@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Справка о доходах и суммах налога (2-НДФЛ)",
+    "category": "INCOME_AND_TAXES",
+    "templateFields": [
+      {
+        "type": "NUMBER",
+        "name": "Год",
+        "key": "year",
+        "required": true,
+        "order": 1
+      }
+    ]
+  },
+  {
+    "name": "Справка о зарплате за период",
+    "category": "INCOME_PERIOD",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Начало периода",
+        "key": "dateStart",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "DATE",
+        "name": "Конец периода",
+        "key": "dateEnd",
+        "required": true,
+        "order": 2
+      }
+    ]
+  },
+  {
+    "name": "Справка о стаже работы",
+    "category": "WORKING_EXPERIENCE",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Начало периода",
+        "key": "dateStart",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "DATE",
+        "name": "Конец периода",
+        "key": "dateEnd",
+        "required": true,
+        "order": 2
+      }
+    ]
+  },
+  {
+    "name": "Сведения о трудовой деятельности",
+    "category": "STDR",
+    "templateFields": []
+  },
+  {
+    "name": "О начисленных страховых взносах",
+    "category": "INSURANCE_PAYMENTS",
+    "templateFields": []
+  }
+]

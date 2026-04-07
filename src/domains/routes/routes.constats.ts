@@ -1,0 +1,18 @@
+export const RouteErrors = {
+  TEMPLATE_NOT_FOUND: 'Шаблон маршрута не найден',
+  ROUTE_NOT_FOUND: 'Маршрут не найден',
+  STAGE_NOT_FOUND: 'Этап маршрута не найден',
+  INCORRECT_STAGES_LIST: 'Некорректный список этапов',
+  NO_EMPLOYEES: 'В выбранной организации нет сотрудников',
+  DEPARTMENT_NO_EMPLOYEES: 'В выбранных отделах нет сотрудников',
+  RESPONSIBLE_NOT_ALLOWED: 'Нельзя назначить отвественного',
+  STAGE_NOT_DEFINED: 'Не найден шаг маршрута',
+  STAGE_ORDER_INCORRECT: 'Некорректное значение order',
+  UPDATE_COMPLETED_STAGE: 'Нельзя редактировать завершенный этап',
+  DOCUMENT_REJECTED: 'Документ уже отклонен',
+  APPLICATION_REJECTED: 'Заявление уже отклонено',
+  CANT_DELETE_ALL_STAGES: 'Нельзя удалить единственный этап в маршруте',
+  DOCUMENT_NOT_FOUND: 'Документ не найден',
+  ROUTE_COMPLETED: 'Маршрут уже завершен',
+  ROUTE_NOT_COMPLETED: 'Маршрут еще не завершен',
+};

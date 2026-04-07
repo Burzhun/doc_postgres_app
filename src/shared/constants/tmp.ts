@@ -1,0 +1,3 @@
+export const TMP_MANAGER_EMPLOYEE_ID = 'ef81f201-61f5-11ee-babe-503eaa06a2cf';
+export const TMP_EMPLOYEE_ID = '1f6c7529-1386-11e7-a40e-003048fef484';
+export const TMP_ORGANIZATION_ID = '395aa895-af38-11e3-90d0-003048fef484';

@@ -1,0 +1,401 @@
+[
+  {
+    "name": "Ежегодный оплачиваемый отпуск",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "ANNUAL_PAID_VACATION",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата начала отпуска",
+        "key": "startDate",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "NUMBER",
+        "name": "Кол-во календарных дней отпуска",
+        "key": "daysNumber",
+        "required": true,
+        "order": 2
+      }
+    ]
+  },
+  {
+    "name": "Отпуск без сохранения заработной платы",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "VACATION_WITHOUT_PAY",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата начала отпуска",
+        "key": "startDate",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "NUMBER",
+        "name": "Кол-во календарных дней отпуска",
+        "key": "daysNumber",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "TEXT",
+        "name": "Причина предоставления отпуска",
+        "key": "reason",
+        "required": true,
+        "order": 3
+      }
+    ]
+  },
+  {
+    "name": "Перенос отпуска",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "POSTPONEMENT_OF_VACATION",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "02.013",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата начала отпуска",
+        "key": "oldStartDate",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "DATE",
+        "name": "Дата окончания отпуска",
+        "key": "oldEndDate",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "DATE",
+        "name": "Новая дата начала отпуска",
+        "key": "newStartDate",
+        "required": true,
+        "order": 3
+      },
+      {
+        "type": "DATE",
+        "name": "Новая дата окончания отпуска",
+        "key": "newEndDate",
+        "required": true,
+        "order": 4
+      },
+      {
+        "type": "TEXT",
+        "name": "Причина переноса отпуска",
+        "key": "reason",
+        "required": true,
+        "order": 5
+      }
+    ]
+  },
+  {
+    "name": "Перевод",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "TRANSFER",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата перевода",
+        "key": "date",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "TEXT",
+        "name": "Наименование новой должности",
+        "key": "position",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "TEXT",
+        "name": "Наименование отдела",
+        "key": "department",
+        "required": true,
+        "order": 3
+      }
+    ]
+  },
+  {
+    "name": "Увольнение",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "DISMISSAL",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата увольнения",
+        "key": "date",
+        "required": true,
+        "order": 1
+      }
+    ]
+  },
+  {
+    "name": "Отпуск по беременности",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "MATERNITY_VACATION",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата начала отпуска",
+        "key": "startDate",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "DATE",
+        "name": "Дата окончания отпуска",
+        "key": "endDate",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "TEXT",
+        "name": "Листок нетрудоспособности, номер сертификата",
+        "key": "disabilityCertNumber",
+        "required": true,
+        "order": 3
+      },
+      {
+        "type": "DATE",
+        "name": "Листок нетрудоспособности, дата сертификата",
+        "key": "disabilityCertDate",
+        "required": true,
+        "order": 4
+      }
+    ]
+  },
+  {
+    "name": "Отпуск по уходу за ребенком",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "PARENTAL_VACATION",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "TEXT",
+        "name": "ФИО ребенка",
+        "key": "childFullName",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "DATE",
+        "name": "Дата рождения ребенка",
+        "key": "childBirthDate",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "DATE",
+        "name": "Дата начала отпуска",
+        "key": "startDate",
+        "required": true,
+        "order": 3
+      },
+      {
+        "type": "SELECT",
+        "name": "До достижения ребенком возраста (лет)",
+        "key": "childAge",
+        "required": true,
+        "order": 3,
+        "options": ["1,5", "3"]
+      }
+    ]
+  },
+  {
+    "name": "Донорский день",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "DONOR_DAY",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата дополнительного дня отдыха",
+        "key": "date",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "TEXT",
+        "name": "Номер справки донора",
+        "key": "certNumber",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "DATE",
+        "name": "Дата выдачи справки донора",
+        "key": "certDate",
+        "required": true,
+        "order": 3
+      }
+    ]
+  },
+  {
+    "name": "Согласие на работу в выходной день",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "CONSENT_TO_WORK_ON_DAY_OFF",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата выходного дня",
+        "key": "date",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "TEXT",
+        "name": "Причина работы в выходной день",
+        "key": "reason",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "SELECT",
+        "name": "Выбираю в виде компенсации",
+        "key": "compensation",
+        "required": true,
+        "order": 3,
+        "options": [
+          "оплату труда в двойном размере без дополнительных выходных",
+          "оплату труда в одинарном размере с дополнительным выходным"
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Ведение трудовой книжки",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "MAINTAINING_WORK_RECORD",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата начала ведения",
+        "key": "date",
+        "required": true,
+        "order": 1
+      }
+    ]
+  },
+  {
+    "name": "Материальная помощь",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "FINANCIAL_ASSISTANCE",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "TEXT",
+        "name": "Причина, по которой требуется материальная помощь",
+        "key": "reason",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "NUMBER",
+        "name": "Размер материальной помощи в числовом выражении",
+        "key": "amount",
+        "required": true,
+        "order": 2
+      }
+    ]
+  },
+  {
+    "name": "Налоговый вычет по налогу на доходы физических лиц на ребенка",
+    "active": true,
+    "signingByEmployeeSesEnabled": false,
+    "substitutorCreationHintEnabled": false,
+    "allowRetroactively": false,
+    "category": "PERSONAL_INCOME_TAX_DEDUCTION_FOR_A_CHILD",
+    "attachmentsMode": "OPTIONAL",
+    "attachmentsHint": null,
+    "mintrudDocumentTypeCode": "12.999",
+    "templateFields": [
+      {
+        "type": "DATE",
+        "name": "Дата, с которой необходимо предоставить налоговый вычет",
+        "key": "date",
+        "required": true,
+        "order": 1
+      },
+      {
+        "type": "TEXT",
+        "name": "ФИО ребенка",
+        "key": "childFullName",
+        "required": true,
+        "order": 2
+      },
+      {
+        "type": "DATE",
+        "name": "Дата рождения ребенка",
+        "key": "childBirthDate",
+        "required": true,
+        "order": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+import { ApiProperty, ApiPropertyOptional } from '@nestjs/swagger';
+import { Expose, Type } from 'class-transformer';
+
+import { swaggerDateTimeStringExample } from '../../../shared/constants/swagger-examples.constants';
+import { MintrudDocumentTypeResponse } from '../../mintrud-documents-types/responses/mintrud-document-type.response';
+import { TemplateFieldResponse } from '../../template-fields/responses/template-field.response';
+import {
+  ApplicationAttachmentsMode,
+  ApplicationTypeCategory,
+} from '../entities/application-type.entity';
+
+export class ApplicationTypeListItemResponse {
+  @Expose()
+  @ApiProperty()
+  id: string;
+
+  @Expose()
+  @ApiProperty()
+  name: string;
+
+  @Expose()
+  @ApiProperty()
+  active: boolean;
+
+  @Expose()
+  @ApiProperty()
+  signingByEmployeeSesEnabled: boolean;
+
+  @Expose()
+  @ApiProperty()
+  substitutorCreationHintEnabled: boolean;
+
+  @Expose()
+  @ApiProperty()
+  allowRetroactively: boolean;
+
+  @Expose()
+  @ApiProperty({ enum: ApplicationTypeCategory, enumName: 'EApplicationTypeCategory' })
+  category: ApplicationTypeCategory;
+
+  @Expose()
+  @ApiProperty({ enum: ApplicationAttachmentsMode, enumName: 'EApplicationAttachmentsMode' })
+  attachmentsMode: ApplicationAttachmentsMode;
+
+  @Expose()
+  @ApiProperty({ type: String, nullable: true })
+  attachmentsHint: string | null;
+
+  @Expose()
+  @ApiProperty({ type: MintrudDocumentTypeResponse })
+  @Type(() => MintrudDocumentTypeResponse)
+  mintrudDocumentType: MintrudDocumentTypeResponse;
+
+  @Expose()
+  @ApiProperty()
+  routeTemplateId: string;
+
+  @Expose()
+  @ApiPropertyOptional({ type: TemplateFieldResponse, isArray: true })
+  @Type(() => TemplateFieldResponse)
+  templateFields?: TemplateFieldResponse[];
+
+  @Expose()
+  @ApiProperty({ example: swaggerDateTimeStringExample })
+  createdAt: Date;
+
+  @Expose()
+  @ApiProperty({ example: swaggerDateTimeStringExample })
+  updatedAt: Date;
+}

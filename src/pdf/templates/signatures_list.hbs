@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title></title>
+</head>
+<body class="flex justify-center bg-white">
+
+<div class="flex flex-col items-stretch gap-4 px-10 w-full">
+
+
+  <div class="border-[#904ce4] border-2 p-2 pb-0 text-[#904ce4] text-xs">
+    <p class="text-center font-bold mt-2">{{title}}</p>
+
+    <div
+      class="grid grid-cols-16 grid-rows-[3.5rem] items-center p-[0_0.5rem] font-bold">
+      <div class="flex-col items-center col-span-4 gap-0 ">Подписант</div>
+      <div class="flex-col items-center col-span-8 gap-0">Сертификат <p>(Тип, кем выдан, идентификатор, период дейстия)</p></div>
+      <div class="flex items-center col-span-4 gap-0">Дата и время подписания</div>
+    </div>
+
+    {{#each signatures}}
+      <div
+        class="grid grid-cols-16 grid-rows-[minmax(3.5rem,max-content)] py-1.5 items-center p-[0_0.5rem] border-[#904ce4] border-t-2 mt-[-2px] break-inside-avoid-page">
+        <div class="h-full flex flex-col col-span-4 justify-center gap-0">
+            <p>{{name}}</p>
+        </div>
+        <div class="h-full flex flex-col col-span-8 justify-center gap-0">
+            {{#each certificateLines}}
+              <p>{{this}}</p>
+            {{/each}}
+        </div>
+        <div class="h-full flex flex-col col-span-4 justify-center gap-0">
+          <p>{{completedAt}}</p>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+
+</div>
+
+</body>
+</html>

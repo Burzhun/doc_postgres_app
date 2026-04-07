@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Протокол КЭДО</title>
+</head>
+<body class="flex justify-center bg-white">
+
+<div class="flex flex-col items-stretch gap-4 px-10 w-full">
+  <div class="text-[#7b29e0] text-center font-bold">
+    Система Эффектум КЭДО <br />
+    Идентификатор {{id}}
+  </div>
+  <h1 class="text-2xl font-bold">Протокол_КЭДО.pdf</h1>
+  <p class="font-bold mt-2">{{documentType}}, тип - {{docName}} от {{createDate}}</p>
+
+  <div>
+    <div
+      class="grid grid-cols-17 grid-rows-[3.5rem] items-center p-[0_0.5rem] border-gray-400 border-2 font-bold bg-gray-100">
+      <div class="h-full flex items-center col-span-3 gap-0 border-gray-400 border-r-2">Дата и время события</div>
+      <div class="h-full flex items-center col-span-9 gap-0 border-gray-400 border-r-2 pl-2">Событие</div>
+      <div class="h-full flex items-center col-span-5 gap-0 border-gray-400 pl-2">Инициатор события</div>
+    </div>
+
+    {{#each stages}}
+      <div
+        class="grid grid-cols-17 grid-rows-[minmax(3.5rem,max-content)] items-center p-[0_0.5rem] border-gray-400 border-2 mt-[-2px] break-inside-avoid-page">
+        <div class="h-full flex flex-col col-span-3 justify-center gap-0 border-gray-400 border-r-2">
+            <p>{{completedAt}}</p>
+        </div>
+        <div class="h-full flex flex-col col-span-9 justify-center gap-0 border-gray-400 border-r-2 pl-2">
+          <p>{{actionType}}</p>
+        </div>
+        <div class="h-full flex flex-col col-span-5 justify-center gap-0 pl-2">
+          <p>{{name}}</p>
+        </div>
+      </div>
+    {{/each}}
+  </div>
+
+</div>
+
+</body>
+</html>

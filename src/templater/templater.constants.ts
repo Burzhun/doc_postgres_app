@@ -1,0 +1,18 @@
+export const systemFieldsKeys = {
+  applicantLastName: 'applicantLastName',
+  applicantFirstName: 'applicantFirstName',
+  applicantPatronymic: 'applicantPatronymic',
+  applicantPosition: 'applicantPosition',
+  applicantDepartment: 'applicantDepartment',
+  organizationName: 'organizationName',
+  organizationShortName: 'organizationShortName',
+  managerLastName: 'managerLastName',
+  managerFirstName: 'managerFirstName',
+  managerPatronymic: 'managerPatronymic',
+  managerPosition: 'managerPosition',
+  managerDepartment: 'managerDepartment',
+  applicationDate: 'applicationDate',
+  year: 'year',
+  dateStart: 'dateStart',
+  dateEnd: 'dateEnd',
+};
